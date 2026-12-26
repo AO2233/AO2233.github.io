@@ -1,0 +1,83 @@
+{
+  "rate": 30,
+  "names": [
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "左腕",
+    "左ひじ",
+    "左手首",
+    "左親指０",
+    "左親指１",
+    "左親指２",
+    "左人指１",
+    "左人指２",
+    "左人指３",
+    "左中指１",
+    "左中指２",
+    "左中指３",
+    "左薬指１",
+    "左薬指２",
+    "左薬指３",
+    "左小指１",
+    "左小指２",
+    "左小指３",
+    "右腕",
+    "右ひじ",
+    "右手首",
+    "右親指０",
+    "右親指１",
+    "右親指２",
+    "右人指１",
+    "右人指２",
+    "右人指３",
+    "右中指１",
+    "右中指２",
+    "右中指３",
+    "右薬指１",
+    "右薬指２",
+    "右薬指３",
+    "右小指１",
+    "右小指２",
+    "右小指３"
+  ],
+  "clips": [
+    {
+      "id": "snowshine",
+      "file": "74a158fd25f425a7.bin",
+      "action": "A_actor_aurora_ui_relax_react",
+      "start": 0,
+      "duration": 8.916666984558105,
+      "offset": 0,
+      "count": 268
+    },
+    {
+      "id": "yvonne",
+      "file": "55a26276230c7ea9.bin",
+      "action": "A_actor_yvonne_ui_relax_sp_01",
+      "start": 0,
+      "duration": 7.666666507720947,
+      "offset": 43040,
+      "count": 230
+    },
+    {
+      "id": "gilberta",
+      "file": "8fcab96fc84830cc.bin",
+      "action": "A_actor_aglina_ui_relax_react",
+      "start": 0.65,
+      "duration": 4.699999999999999,
+      "offset": 80000,
+      "count": 141
+    },
+    {
+      "id": "ardelia",
+      "file": "01741dc33ea896ed.bin",
+      "action": "A_actor_ardelia_ui_relax_react",
+      "start": 2.8,
+      "duration": 4.8,
+      "offset": 102720,
+      "count": 144
+    }
+  ]
+}

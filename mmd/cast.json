@@ -1,0 +1,7 @@
+{
+  "luka": { "backend": "mmd", "packed": true, "model": "/mmd/luka/Black.pmx", "outfit": "luka", "name": "巡音ルカ", "latin": "LUKA" },
+  "luka-white": { "backend": "mmd", "packed": true, "model": "/mmd/luka/White.pmx", "outfit": "luka", "name": "巡音ルカ", "latin": "LUKA" },
+  "miku": { "backend": "mmd", "packed": true, "model": "/mmd/miku/Black.pmx", "outfit": "dress", "name": "初音ミク", "latin": "MIKU" },
+  "miku-white": { "backend": "mmd", "packed": true, "model": "/mmd/miku/White.pmx", "outfit": "dress", "starEyes": true, "name": "初音ミク", "latin": "MIKU" },
+  "miku-breath": { "backend": "mmd", "packed": true, "model": "/mmd/miku-breath/Breath.pmx", "outfit": "breath", "name": "ブレス・ユー", "latin": "MIKU" }
+}
